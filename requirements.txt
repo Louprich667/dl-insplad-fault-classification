@@ -1,0 +1,9 @@
+scikit-learn
+pandas
+matplotlib
+pillow
+wandb
+tqdm
+pyyaml
+jupyter
+ipykernel

@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+data/
+outputs/
+wandb/
+.env
+*.pt
+*.pth
+*.ckpt
+results/GUIDE_ORAL_ET_RAPPORT.md
